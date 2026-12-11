@@ -2,7 +2,7 @@
 
 Software engineering student at the **Technical University of Sofia**, building full-stack web apps and learning by shipping small projects.
 
-- 🛠️ Working with **JavaScript / Node.js, React, MongoDB and C#**
+- 🛠️ Working with **JavaScript / TypeScript, Node.js, React & React Native, Python and C#**
 - 🌱 Currently learning: system integration and backend architecture
 - 🤝 Open to collaborating on interesting projects
 - 📫 Reach me at **tekolev01@gmail.com**
@@ -20,7 +20,18 @@ Software engineering student at the **Technical University of Sofia**, building 
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## Featured projects
+## Recent work
+
+These repositories are private. Demos and details are available on request.
+
+| Project | Description | Stack |
+|---|---|---|
+| **Бонче** (diploma thesis) | Mobile expense tracker: scan a receipt and get the store, items and total via OCR; budgets, recurring payments, income, price history and monthly reports, synced to the cloud | React Native (Expo), TypeScript, Supabase, Node.js OCR server (Tesseract) |
+| **Technical operations module** | Service requests, technician tasks, site inspections, payments and reports for a security company | Node.js, SQLite, REST API |
+| **Warehouse with barcodes** | Mobile-first stock management: barcode scanning, issuing equipment by region, per-employee records | HTML, CSS, JavaScript |
+| **Video verification gateway** | On an alarm, shows live video and a clip starting 15 seconds before the signal, with AI person detection; integrates with Hikvision and Dahua recorders | Python, FastAPI, SQLAlchemy, Docker, YOLO |
+
+## Learning projects
 
 | Project | Description | Stack |
 |---|---|---|
